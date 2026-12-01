@@ -293,3 +293,8 @@ Numbers marked as synthetic or closed loop were measured on the laptop; QNX timi
 | `CLAUDE.md` | | engineering notes: architecture, messages, QNX findings, test rules |
 
 Two-camera stereo mode is still available: set `CAMERA_MODE = "stereo"` in `config.py` and use `qnx/sensor_dodge_usb.conf`.
+
+## Contributors
+
+- AlanSanjit
+- etema23
